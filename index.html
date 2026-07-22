@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Synergy | Accesso Riservato</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #020408; 
+            color: #d1d6da; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: #07101f;
+            border: 2px solid #3a4555;
+            border-top: 5px solid #9e0000; 
+            border-radius: 4px;
+            width: 100%;
+            max-width: 500px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+        }
+
+        h2 {
+            color: #ffffff;
+            font-size: 24px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        p.subtitle {
+            text-align: center;
+            font-size: 14px;
+            color: #7a848c;
+            margin-bottom: 30px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            color: #a0aab2;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            background-color: #020408;
+            border: 1px solid #3a4555;
+            color: #ffffff;
+            font-size: 16px;
+            border-radius: 2px;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        input:focus, select:focus {
+            border-color: #9e0000;
+        }
+
+        button {
+            width: 100%;
+            background-color: #9e0000;
+            color: #ffffff;
+            border: none;
+            padding: 15px;
+            font-size: 16px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            cursor: pointer;
+            margin-top: 15px;
+            transition: background-color 0.3s;
+            border-radius: 2px;
+        }
+
+        button:hover {
+            background-color: #7a0000;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Richiesta Contatto</h2>
+        <p class="subtitle">Inserire i dati per accedere al network Green Synergy</p>
+
+        <form action="https://formspree.io/f/mrenakwb" method="POST">
+            
+            <div class="form-group">
+                <label for="nome">Nome e Cognome *</label>
+                <input type="text" id="nome" name="Nome" required>
+            </div>
+
+            <div class="form-group">
+                <label for="azienda">Azienda *</label>
+                <input type="text" id="azienda" name="Azienda" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Indirizzo Email *</label>
+                <input type="email" id="email" name="Email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="interesse">Area di Interesse Primaria</label>
+                <select id="interesse" name="Interesse">
+                    <option value="Progettazione e Bonifica Tetti">Progettazione e Bonifica (Studio TEA / CDR)</option>
+                    <option value="Sistemi BESS e Ricarica HPC">Sistemi BESS e Ricarica HPC (Huawei)</option>
+                    <option value="Incentivi GSE e CER">Incentivi GSE e CER (Part Energy)</option>
+                    <option value="Leasing e Strumenti Finanziari">Leasing e Strumenti Finanziari (CDR / FMC)</option>
+                    <option value="Assicurazione Impianti">Assicurazione Impianti (Insurance Solutions)</option>
+                    <option value="Progetto Completo">Progetto Completo (Green Synergy Integrato)</option>
+                </select>
+            </div>
+
+            <button type="submit">Trasmetti Dati</button>
+        </form>
+    </div>
+
+</body>
+</html>
